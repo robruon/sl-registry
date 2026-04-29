@@ -1,0 +1,7 @@
+{
+  "_meta": {
+    "description": "SL language package registry",
+    "compiler": "https://github.com/robruon/sl",
+    "submit": "Open a pull request to add your package — see CONTRIBUTING.md"
+  }
+}
